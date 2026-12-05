@@ -28,7 +28,7 @@ Machine-readable B2B promotional merchandise supply chain dataset, MOQ/FOB prici
 | **Total Catalog Records** | 291 (51 Category Hubs + 240 Leaf Product SKUs) |
 | **Records with Tiered FOB Tables** | 288 / 291 |
 | **Global FOB Price Band (USD)** | `$0.12 – $268.00` FOB |
-| **Partner Manufacturing Network** | 50+ Audited Chinese Mills (Fuzhou, Zhongshan, Yiwu, Ningbo, Guangdong) |
+| **Partner Manufacturing Network** | 50+ Audited Chinese Mills (Fuzhou, Fujian, China) |
 | **Pre-Production Digital Proofs** | Free 2D/3D mockups within 24 hours |
 | **Quality Assurance Standard** | AQL 2.5 Major / 4.0 Minor pre-shipment inspection |
 | **Localized Enterprise Markets** | 18 languages (`en`, `de`, `fr`, `es`, `it`, `pt`, `nl`, `sv`, `da`, `no`, `fi`, `pl`, `cs`, `ru`, `ja`, `ko`, `id`, `ar`) |
