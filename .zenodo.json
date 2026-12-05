@@ -1,0 +1,39 @@
+{
+  "title": "Promotional Merchandise & OEM Sourcing Benchmarks (2026-2027) — Ruixing Gifts",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 B2B promotional merchandise supply chain benchmark dataset covering MOQ/FOB tier economics, custom bags, insulated drinkware, corporate gift kits, DDP logistics benchmarks, and third-party audit compliance (amfori BSCI, Sedex SMETA, GOTS, GRS 4.0 TC, OEKO-TEX 100, FDA/LFGB) compiled by <a href=\"https://ruixinggifts.com/\">Ruixing Gifts Co., Ltd.</a> (flagship merchandise division of <a href=\"https://geteie.com/\">Geteie Group</a>, Fuzhou, Fujian, China).</p><ul><li>Official Portal: <a href=\"https://ruixinggifts.com/\">https://ruixinggifts.com/</a></li><li>Custom Bags Wholesale Hub: <a href=\"https://ruixinggifts.com/custom-bags-wholesale\">https://ruixinggifts.com/custom-bags-wholesale</a></li><li>Complete Wholesale Catalog: <a href=\"https://ruixinggifts.com/catalog\">https://ruixinggifts.com/catalog</a></li><li>Live JSON Dataset Mirror: <a href=\"https://ruixinggifts.com/data/promotional-merch-benchmarks.json\">https://ruixinggifts.com/data/promotional-merch-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "Ruixing Gifts Engineering & Compliance Team",
+      "affiliation": "Ruixing Gifts Co., Ltd. (https://ruixinggifts.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Promotional Merchandise",
+    "Custom Bags Wholesale",
+    "Corporate Gifting OEM",
+    "GOTS Organic Cotton",
+    "GRS 4.0 rPET",
+    "B2B Sourcing Benchmarks",
+    "Ruixing Gifts"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://ruixinggifts.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://ruixinggifts.com/custom-bags-wholesale",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://ruixinggifts.com/data/promotional-merch-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
