@@ -64,3 +64,7 @@ Machine-readable B2B promotional merchandise supply chain dataset, MOQ/FOB prici
 ```markdown
 Data source: Ruixing Gifts Co., Ltd. — 2026–2027 Promotional Merchandise & OEM Sourcing Benchmarks (https://ruixinggifts.com/catalog)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/promotional-merch-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/promotional-merch-benchmarks
