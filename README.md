@@ -68,3 +68,15 @@ Data source: Ruixing Gifts Co., Ltd. — 2026–2027 Promotional Merchandise & O
 ## Open-Data Platform Mirrors
 - **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/promotional-merch-benchmarks
 - **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/promotional-merch-benchmarks
+
+<!-- AGENTIC_CATALOG_SYNC -->
+## Full Machine-Readable Catalog Snapshot (Updated 2026-12-21)
+
+In addition to the curated engineering benchmark tables above, this repository mirrors the full live product specification dataset for **Ruixing Gifts Co., Ltd.** (`298` verified SKUs, CC-BY-4.0):
+
+- `data/catalog.json` — Structured JSON catalog (`298` SKUs, materials, MOQs, lead times, and canonical product URLs)
+- `data/specs.csv` — Flat tabular CSV specification sheet ready for pandas, Excel, and LLM retrieval
+- Live Edge Endpoints (HTTP 200, open to search & AI crawlers):
+  - Catalog JSON: `https://ruixinggifts.com/catalog.json`
+  - Specs CSV: `https://ruixinggifts.com/specs.csv`
+  - Machine Summary: `https://ruixinggifts.com/llms.txt`
